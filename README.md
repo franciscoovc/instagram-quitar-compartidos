@@ -14,6 +14,8 @@ Solo marca un post como "quitado" cuando Instagram responde con datos válidos y
 
 ## Uso
 
+**Página con el código listo para copiar y bookmarklet:** https://franciscoovc.github.io/instagram-quitar-compartidos/
+
 1. Inicia sesión en Instagram desde la computadora y entra a `https://www.instagram.com/TU_USUARIO/reposts/`.
 2. Abre la consola del navegador (`Ctrl+Shift+J` en Windows/Linux, `Cmd+Opt+J` en Mac).
 3. Copia todo el contenido de [`instagram-quitar-compartidos.js`](instagram-quitar-compartidos.js), pégalo y presiona Enter.
